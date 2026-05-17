@@ -1,0 +1,1352 @@
+[
+  {
+    "id": "T-0141",
+    "client_id": "c_dental",
+    "request_type": "urgent_outage",
+    "title": "CDN purge needed \u2014 stale cached pages \u2014 reported again",
+    "description": "Full CDN purge after homepage redeploy.",
+    "hours": 1.01,
+    "closed_at": "2026-04-15"
+  },
+  {
+    "id": "T-0095",
+    "client_id": "c_blue",
+    "request_type": "plugin_issue",
+    "title": "Yoast SEO plugin throwing PHP warnings (follow-up)",
+    "description": "Warnings in admin after WP core update \u2014 bump plugin version.",
+    "hours": 1.43,
+    "closed_at": "2026-02-07"
+  },
+  {
+    "id": "T-0004",
+    "client_id": "c_moss",
+    "request_type": "content_update",
+    "title": "Add new staff bio to team page",
+    "description": "Add bio and photo for new hire to the team page.",
+    "hours": 1.25,
+    "closed_at": "2026-03-18"
+  },
+  {
+    "id": "T-0015",
+    "client_id": "c_acme",
+    "request_type": "content_update",
+    "title": "Add blog post about new product launch \u2014 reported again",
+    "description": "Publish announcement post with images and CTA.",
+    "hours": 1.46,
+    "closed_at": "2026-03-16"
+  },
+  {
+    "id": "T-0010",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Update pricing table",
+    "description": "Adjust pricing tiers and feature list on pricing page.",
+    "hours": 1.25,
+    "closed_at": "2026-04-01"
+  },
+  {
+    "id": "T-0039",
+    "client_id": "c_summit",
+    "request_type": "bug_fix",
+    "title": "Mobile menu doesn't close after tap \u2014 reported again",
+    "description": "Hamburger menu stays open after selecting an item on iOS Safari.",
+    "hours": 1.32,
+    "closed_at": "2026-03-28"
+  },
+  {
+    "id": "T-0056",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Booking calendar shows wrong timezone (follow-up)",
+    "description": "Event calendar plugin set to UTC, should be America/New_York.",
+    "hours": 2.34,
+    "closed_at": "2026-02-19"
+  },
+  {
+    "id": "T-0115",
+    "client_id": "c_kanawha",
+    "request_type": "plugin_issue",
+    "title": "Translation plugin missing strings",
+    "description": "Re-scan template files and re-import .po strings.",
+    "hours": 2.17,
+    "closed_at": "2026-03-26"
+  },
+  {
+    "id": "T-0135",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "Site loading blank white page \u2014 reported again",
+    "description": "Fatal PHP error after plugin auto-update; rollback plugin.",
+    "hours": 2.33,
+    "closed_at": "2026-02-14"
+  },
+  {
+    "id": "T-0009",
+    "client_id": "c_blue",
+    "request_type": "content_update",
+    "title": "Replace homepage hero image \u2014 reported again",
+    "description": "Swap the hero banner image with the new seasonal photo.",
+    "hours": 0.95,
+    "closed_at": "2026-01-17"
+  },
+  {
+    "id": "T-0018",
+    "client_id": "c_kanawha",
+    "request_type": "content_update",
+    "title": "Update copyright year in footer \u2014 reported again",
+    "description": "Bump footer copyright year sitewide.",
+    "hours": 0.65,
+    "closed_at": "2026-03-16"
+  },
+  {
+    "id": "T-0041",
+    "client_id": "c_dental",
+    "request_type": "bug_fix",
+    "title": "Search returns no results (follow-up)",
+    "description": "Site search index appears stale or filter is misconfigured.",
+    "hours": 2.61,
+    "closed_at": "2026-03-04"
+  },
+  {
+    "id": "T-0070",
+    "client_id": "c_ridge",
+    "request_type": "design_change",
+    "title": "Update fonts to match new brand kit",
+    "description": "Load new Google Fonts and update typography scale.",
+    "hours": 1.89,
+    "closed_at": "2026-01-21"
+  },
+  {
+    "id": "T-0038",
+    "client_id": "c_north",
+    "request_type": "bug_fix",
+    "title": "Mobile menu doesn't close after tap (follow-up)",
+    "description": "Hamburger menu stays open after selecting an item on iOS Safari.",
+    "hours": 1.31,
+    "closed_at": "2026-02-21"
+  },
+  {
+    "id": "T-0017",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Update copyright year in footer (follow-up)",
+    "description": "Bump footer copyright year sitewide.",
+    "hours": 0.25,
+    "closed_at": "2026-03-20"
+  },
+  {
+    "id": "T-0114",
+    "client_id": "c_harbor",
+    "request_type": "plugin_issue",
+    "title": "Booking plugin conflicts with theme \u2014 reported again",
+    "description": "Theme overrides plugin template; create child-theme override.",
+    "hours": 2.45,
+    "closed_at": "2026-03-09"
+  },
+  {
+    "id": "T-0133",
+    "client_id": "c_acme",
+    "request_type": "urgent_outage",
+    "title": "Site loading blank white page",
+    "description": "Fatal PHP error after plugin auto-update; rollback plugin.",
+    "hours": 2.67,
+    "closed_at": "2026-01-05"
+  },
+  {
+    "id": "T-0149",
+    "client_id": "c_ridge",
+    "request_type": "urgent_outage",
+    "title": "Checkout completely broken on mobile (follow-up)",
+    "description": "JS bundle hash mismatch after deploy; rebuild and redeploy.",
+    "hours": 3.29,
+    "closed_at": "2026-03-26"
+  },
+  {
+    "id": "T-0053",
+    "client_id": "c_harbor",
+    "request_type": "bug_fix",
+    "title": "Footer column misaligned on Firefox (follow-up)",
+    "description": "Flexbox gap rule unsupported in old Firefox; add fallback.",
+    "hours": 1.83,
+    "closed_at": "2026-01-07"
+  },
+  {
+    "id": "T-0138",
+    "client_id": "c_dental",
+    "request_type": "urgent_outage",
+    "title": "DNS resolution failure for primary domain \u2014 reported again",
+    "description": "Registrar pushed bad NS records; revert and propagate.",
+    "hours": 3.46,
+    "closed_at": "2026-01-03"
+  },
+  {
+    "id": "T-0005",
+    "client_id": "c_blue",
+    "request_type": "content_update",
+    "title": "Add new staff bio to team page (follow-up)",
+    "description": "Add bio and photo for new hire to the team page.",
+    "hours": 1.03,
+    "closed_at": "2026-03-02"
+  },
+  {
+    "id": "T-0126",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "SSL certificate expired \u2014 reported again",
+    "description": "Renew certificate via ACME and force reissue.",
+    "hours": 1.46,
+    "closed_at": "2026-03-22"
+  },
+  {
+    "id": "T-0122",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "Site is down \u2014 500 error sitewide (follow-up)",
+    "description": "Origin returning 500 \u2014 likely PHP memory exhaustion. Restart php-fpm and raise memory limit.",
+    "hours": 3.79,
+    "closed_at": "2026-04-10"
+  },
+  {
+    "id": "T-0007",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Replace homepage hero image",
+    "description": "Swap the hero banner image with the new seasonal photo.",
+    "hours": 0.88,
+    "closed_at": "2026-03-07"
+  },
+  {
+    "id": "T-0118",
+    "client_id": "c_dental",
+    "request_type": "plugin_issue",
+    "title": "Security plugin blocking legitimate logins",
+    "description": "Whitelist office IPs in firewall rule.",
+    "hours": 1.33,
+    "closed_at": "2026-02-11"
+  },
+  {
+    "id": "T-0050",
+    "client_id": "c_kanawha",
+    "request_type": "bug_fix",
+    "title": "404 on old blog URL after slug change (follow-up)",
+    "description": "Add 301 redirect from old URL to new.",
+    "hours": 1.31,
+    "closed_at": "2026-02-24"
+  },
+  {
+    "id": "T-0061",
+    "client_id": "c_dental",
+    "request_type": "design_change",
+    "title": "Change primary button colour to brand teal",
+    "description": "Update CSS variable for primary button background and hover.",
+    "hours": 0.99,
+    "closed_at": "2026-02-21"
+  },
+  {
+    "id": "T-0119",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Security plugin blocking legitimate logins (follow-up)",
+    "description": "Whitelist office IPs in firewall rule.",
+    "hours": 1.88,
+    "closed_at": "2026-03-01"
+  },
+  {
+    "id": "T-0092",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Update WooCommerce to latest version (follow-up)",
+    "description": "Apply minor version update and smoke-test checkout flow.",
+    "hours": 1.8,
+    "closed_at": "2026-02-18"
+  },
+  {
+    "id": "T-0036",
+    "client_id": "c_moss",
+    "request_type": "bug_fix",
+    "title": "Broken link in main navigation \u2014 reported again",
+    "description": "Top nav 'Services' link returns 404 \u2014 update target slug.",
+    "hours": 0.91,
+    "closed_at": "2026-02-03"
+  },
+  {
+    "id": "T-0074",
+    "client_id": "c_dental",
+    "request_type": "design_change",
+    "title": "Add dark-mode toggle (follow-up)",
+    "description": "Implement prefers-color-scheme and a manual switch in header.",
+    "hours": 5.37,
+    "closed_at": "2026-04-17"
+  },
+  {
+    "id": "T-0139",
+    "client_id": "c_moss",
+    "request_type": "urgent_outage",
+    "title": "CDN purge needed \u2014 stale cached pages",
+    "description": "Full CDN purge after homepage redeploy.",
+    "hours": 0.87,
+    "closed_at": "2026-01-25"
+  },
+  {
+    "id": "T-0127",
+    "client_id": "c_kanawha",
+    "request_type": "urgent_outage",
+    "title": "Database connection refused",
+    "description": "DB instance hit max connections; tune pool and recycle.",
+    "hours": 3.86,
+    "closed_at": "2026-01-27"
+  },
+  {
+    "id": "T-0104",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Form plugin double-sending submissions (follow-up)",
+    "description": "Disable duplicate-submit safeguard misfire after AJAX retry.",
+    "hours": 1.69,
+    "closed_at": "2026-04-08"
+  },
+  {
+    "id": "T-0063",
+    "client_id": "c_north",
+    "request_type": "design_change",
+    "title": "Change primary button colour to brand teal \u2014 reported again",
+    "description": "Update CSS variable for primary button background and hover.",
+    "hours": 0.97,
+    "closed_at": "2026-01-07"
+  },
+  {
+    "id": "T-0073",
+    "client_id": "c_vinyl",
+    "request_type": "design_change",
+    "title": "Add dark-mode toggle",
+    "description": "Implement prefers-color-scheme and a manual switch in header.",
+    "hours": 5.05,
+    "closed_at": "2026-01-02"
+  },
+  {
+    "id": "T-0020",
+    "client_id": "c_dental",
+    "request_type": "content_update",
+    "title": "Replace expired promo banner (follow-up)",
+    "description": "Remove outdated promo banner and restore default layout.",
+    "hours": 0.28,
+    "closed_at": "2026-02-14"
+  },
+  {
+    "id": "T-0136",
+    "client_id": "c_summit",
+    "request_type": "urgent_outage",
+    "title": "DNS resolution failure for primary domain",
+    "description": "Registrar pushed bad NS records; revert and propagate.",
+    "hours": 3.48,
+    "closed_at": "2026-02-06"
+  },
+  {
+    "id": "T-0043",
+    "client_id": "c_dental",
+    "request_type": "bug_fix",
+    "title": "Newsletter signup throws error",
+    "description": "Mailchimp integration returning invalid API key \u2014 re-auth.",
+    "hours": 1.81,
+    "closed_at": "2026-03-28"
+  },
+  {
+    "id": "T-0037",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Mobile menu doesn't close after tap",
+    "description": "Hamburger menu stays open after selecting an item on iOS Safari.",
+    "hours": 1.51,
+    "closed_at": "2026-01-15"
+  },
+  {
+    "id": "T-0051",
+    "client_id": "c_harbor",
+    "request_type": "bug_fix",
+    "title": "404 on old blog URL after slug change \u2014 reported again",
+    "description": "Add 301 redirect from old URL to new.",
+    "hours": 0.89,
+    "closed_at": "2026-02-21"
+  },
+  {
+    "id": "T-0145",
+    "client_id": "c_ridge",
+    "request_type": "urgent_outage",
+    "title": "Login loop after plugin update",
+    "description": "Session cookie domain mismatch; revert plugin to prior version.",
+    "hours": 1.83,
+    "closed_at": "2026-03-06"
+  },
+  {
+    "id": "T-0080",
+    "client_id": "c_acme",
+    "request_type": "design_change",
+    "title": "Add product hover-state animations (follow-up)",
+    "description": "Subtle zoom + shadow on hover for product cards.",
+    "hours": 2.49,
+    "closed_at": "2026-04-21"
+  },
+  {
+    "id": "T-0112",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Booking plugin conflicts with theme",
+    "description": "Theme overrides plugin template; create child-theme override.",
+    "hours": 2.5,
+    "closed_at": "2026-03-08"
+  },
+  {
+    "id": "T-0137",
+    "client_id": "c_acme",
+    "request_type": "urgent_outage",
+    "title": "DNS resolution failure for primary domain (follow-up)",
+    "description": "Registrar pushed bad NS records; revert and propagate.",
+    "hours": 3.39,
+    "closed_at": "2026-04-13"
+  },
+  {
+    "id": "T-0109",
+    "client_id": "c_kanawha",
+    "request_type": "plugin_issue",
+    "title": "Backup plugin failing nightly",
+    "description": "Disk full on staging; rotate retention policy.",
+    "hours": 1.96,
+    "closed_at": "2026-02-04"
+  },
+  {
+    "id": "T-0008",
+    "client_id": "c_north",
+    "request_type": "content_update",
+    "title": "Replace homepage hero image (follow-up)",
+    "description": "Swap the hero banner image with the new seasonal photo.",
+    "hours": 0.95,
+    "closed_at": "2026-04-14"
+  },
+  {
+    "id": "T-0022",
+    "client_id": "c_kanawha",
+    "request_type": "content_update",
+    "title": "Update menu PDF download",
+    "description": "Replace linked PDF with the latest menu version.",
+    "hours": 0.39,
+    "closed_at": "2026-01-07"
+  },
+  {
+    "id": "T-0132",
+    "client_id": "c_summit",
+    "request_type": "urgent_outage",
+    "title": "Payment gateway returning declines on all orders \u2014 reported again",
+    "description": "Gateway API key rotated; update env and redeploy.",
+    "hours": 4.51,
+    "closed_at": "2026-04-07"
+  },
+  {
+    "id": "T-0042",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Search returns no results \u2014 reported again",
+    "description": "Site search index appears stale or filter is misconfigured.",
+    "hours": 2.83,
+    "closed_at": "2026-04-27"
+  },
+  {
+    "id": "T-0066",
+    "client_id": "c_ridge",
+    "request_type": "design_change",
+    "title": "New homepage hero layout \u2014 reported again",
+    "description": "Two-column hero with text left, image right; mobile stacks vertically.",
+    "hours": 4.3,
+    "closed_at": "2026-01-22"
+  },
+  {
+    "id": "T-0029",
+    "client_id": "c_harbor",
+    "request_type": "content_update",
+    "title": "Update About Us copy (follow-up)",
+    "description": "Rewrite About Us section per provided copy doc.",
+    "hours": 1.03,
+    "closed_at": "2026-02-02"
+  },
+  {
+    "id": "T-0019",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Replace expired promo banner",
+    "description": "Remove outdated promo banner and restore default layout.",
+    "hours": 0.93,
+    "closed_at": "2026-04-21"
+  },
+  {
+    "id": "T-0003",
+    "client_id": "c_harbor",
+    "request_type": "content_update",
+    "title": "Update hours on contact page \u2014 reported again",
+    "description": "Change opening hours on the contact page to new schedule.",
+    "hours": 0.59,
+    "closed_at": "2026-04-07"
+  },
+  {
+    "id": "T-0128",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "Database connection refused (follow-up)",
+    "description": "DB instance hit max connections; tune pool and recycle.",
+    "hours": 4.44,
+    "closed_at": "2026-04-20"
+  },
+  {
+    "id": "T-0040",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Search returns no results",
+    "description": "Site search index appears stale or filter is misconfigured.",
+    "hours": 2.7,
+    "closed_at": "2026-04-12"
+  },
+  {
+    "id": "T-0060",
+    "client_id": "c_blue",
+    "request_type": "bug_fix",
+    "title": "Checkout button greyed out \u2014 reported again",
+    "description": "JS error blocks submit handler when shipping country selected.",
+    "hours": 2.84,
+    "closed_at": "2026-03-08"
+  },
+  {
+    "id": "T-0150",
+    "client_id": "c_north",
+    "request_type": "urgent_outage",
+    "title": "Checkout completely broken on mobile \u2014 reported again",
+    "description": "JS bundle hash mismatch after deploy; rebuild and redeploy.",
+    "hours": 3.26,
+    "closed_at": "2026-04-03"
+  },
+  {
+    "id": "T-0047",
+    "client_id": "c_blue",
+    "request_type": "bug_fix",
+    "title": "Images failing to load on product page (follow-up)",
+    "description": "CDN URLs in HTML are pointing at decommissioned bucket.",
+    "hours": 2.91,
+    "closed_at": "2026-01-23"
+  },
+  {
+    "id": "T-0068",
+    "client_id": "c_vinyl",
+    "request_type": "design_change",
+    "title": "Redesign pricing cards (follow-up)",
+    "description": "Switch from list view to three-card layout with featured tier centred.",
+    "hours": 3.29,
+    "closed_at": "2026-02-25"
+  },
+  {
+    "id": "T-0071",
+    "client_id": "c_north",
+    "request_type": "design_change",
+    "title": "Update fonts to match new brand kit (follow-up)",
+    "description": "Load new Google Fonts and update typography scale.",
+    "hours": 1.77,
+    "closed_at": "2026-04-26"
+  },
+  {
+    "id": "T-0033",
+    "client_id": "c_moss",
+    "request_type": "bug_fix",
+    "title": "Contact form not submitting \u2014 reported again",
+    "description": "Form submits but returns 500. Check SMTP relay and form plugin logs.",
+    "hours": 2.26,
+    "closed_at": "2026-01-04"
+  },
+  {
+    "id": "T-0098",
+    "client_id": "c_summit",
+    "request_type": "plugin_issue",
+    "title": "Stripe plugin payment intent error (follow-up)",
+    "description": "Some payment intents failing with idempotency-key collision.",
+    "hours": 3.43,
+    "closed_at": "2026-01-14"
+  },
+  {
+    "id": "T-0025",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Add testimonial to homepage",
+    "description": "Insert new client testimonial with photo to homepage carousel.",
+    "hours": 1.11,
+    "closed_at": "2026-02-25"
+  },
+  {
+    "id": "T-0065",
+    "client_id": "c_blue",
+    "request_type": "design_change",
+    "title": "New homepage hero layout (follow-up)",
+    "description": "Two-column hero with text left, image right; mobile stacks vertically.",
+    "hours": 4.42,
+    "closed_at": "2026-03-16"
+  },
+  {
+    "id": "T-0016",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Update copyright year in footer",
+    "description": "Bump footer copyright year sitewide.",
+    "hours": 0.25,
+    "closed_at": "2026-01-20"
+  },
+  {
+    "id": "T-0034",
+    "client_id": "c_ridge",
+    "request_type": "bug_fix",
+    "title": "Broken link in main navigation",
+    "description": "Top nav 'Services' link returns 404 \u2014 update target slug.",
+    "hours": 0.33,
+    "closed_at": "2026-01-11"
+  },
+  {
+    "id": "T-0076",
+    "client_id": "c_vinyl",
+    "request_type": "design_change",
+    "title": "Refresh footer layout",
+    "description": "Restyle footer columns and add new newsletter signup.",
+    "hours": 1.45,
+    "closed_at": "2026-02-21"
+  },
+  {
+    "id": "T-0121",
+    "client_id": "c_kanawha",
+    "request_type": "urgent_outage",
+    "title": "Site is down \u2014 500 error sitewide",
+    "description": "Origin returning 500 \u2014 likely PHP memory exhaustion. Restart php-fpm and raise memory limit.",
+    "hours": 3.42,
+    "closed_at": "2026-01-08"
+  },
+  {
+    "id": "T-0082",
+    "client_id": "c_harbor",
+    "request_type": "design_change",
+    "title": "Refresh About page imagery",
+    "description": "Replace stock photos with team photos provided.",
+    "hours": 1.41,
+    "closed_at": "2026-02-27"
+  },
+  {
+    "id": "T-0057",
+    "client_id": "c_harbor",
+    "request_type": "bug_fix",
+    "title": "Booking calendar shows wrong timezone \u2014 reported again",
+    "description": "Event calendar plugin set to UTC, should be America/New_York.",
+    "hours": 2.22,
+    "closed_at": "2026-02-05"
+  },
+  {
+    "id": "T-0110",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Backup plugin failing nightly (follow-up)",
+    "description": "Disk full on staging; rotate retention policy.",
+    "hours": 1.95,
+    "closed_at": "2026-03-02"
+  },
+  {
+    "id": "T-0144",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "WP admin locked out for owner \u2014 reported again",
+    "description": "Restore admin user via WP-CLI and rotate password.",
+    "hours": 1.55,
+    "closed_at": "2026-02-02"
+  },
+  {
+    "id": "T-0044",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Newsletter signup throws error (follow-up)",
+    "description": "Mailchimp integration returning invalid API key \u2014 re-auth.",
+    "hours": 2.06,
+    "closed_at": "2026-04-27"
+  },
+  {
+    "id": "T-0117",
+    "client_id": "c_ridge",
+    "request_type": "plugin_issue",
+    "title": "Translation plugin missing strings \u2014 reported again",
+    "description": "Re-scan template files and re-import .po strings.",
+    "hours": 2.11,
+    "closed_at": "2026-01-14"
+  },
+  {
+    "id": "T-0142",
+    "client_id": "c_dental",
+    "request_type": "urgent_outage",
+    "title": "WP admin locked out for owner",
+    "description": "Restore admin user via WP-CLI and rotate password.",
+    "hours": 1.4,
+    "closed_at": "2026-03-21"
+  },
+  {
+    "id": "T-0069",
+    "client_id": "c_dental",
+    "request_type": "design_change",
+    "title": "Redesign pricing cards \u2014 reported again",
+    "description": "Switch from list view to three-card layout with featured tier centred.",
+    "hours": 2.8,
+    "closed_at": "2026-01-28"
+  },
+  {
+    "id": "T-0107",
+    "client_id": "c_moss",
+    "request_type": "plugin_issue",
+    "title": "Image-optimisation plugin license expired (follow-up)",
+    "description": "Renew license and re-enable bulk optimisation.",
+    "hours": 0.27,
+    "closed_at": "2026-01-17"
+  },
+  {
+    "id": "T-0001",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Update hours on contact page",
+    "description": "Change opening hours on the contact page to new schedule.",
+    "hours": 0.55,
+    "closed_at": "2026-03-14"
+  },
+  {
+    "id": "T-0055",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "Booking calendar shows wrong timezone",
+    "description": "Event calendar plugin set to UTC, should be America/New_York.",
+    "hours": 1.78,
+    "closed_at": "2026-03-21"
+  },
+  {
+    "id": "T-0087",
+    "client_id": "c_dental",
+    "request_type": "design_change",
+    "title": "New 404 page design \u2014 reported again",
+    "description": "Custom 404 illustration plus search bar and recent posts list.",
+    "hours": 1.76,
+    "closed_at": "2026-03-25"
+  },
+  {
+    "id": "T-0130",
+    "client_id": "c_kanawha",
+    "request_type": "urgent_outage",
+    "title": "Payment gateway returning declines on all orders",
+    "description": "Gateway API key rotated; update env and redeploy.",
+    "hours": 4.28,
+    "closed_at": "2026-03-28"
+  },
+  {
+    "id": "T-0097",
+    "client_id": "c_ridge",
+    "request_type": "plugin_issue",
+    "title": "Stripe plugin payment intent error",
+    "description": "Some payment intents failing with idempotency-key collision.",
+    "hours": 3.16,
+    "closed_at": "2026-03-12"
+  },
+  {
+    "id": "T-0113",
+    "client_id": "c_harbor",
+    "request_type": "plugin_issue",
+    "title": "Booking plugin conflicts with theme (follow-up)",
+    "description": "Theme overrides plugin template; create child-theme override.",
+    "hours": 2.42,
+    "closed_at": "2026-04-20"
+  },
+  {
+    "id": "T-0035",
+    "client_id": "c_harbor",
+    "request_type": "bug_fix",
+    "title": "Broken link in main navigation (follow-up)",
+    "description": "Top nav 'Services' link returns 404 \u2014 update target slug.",
+    "hours": 0.36,
+    "closed_at": "2026-04-26"
+  },
+  {
+    "id": "T-0089",
+    "client_id": "c_north",
+    "request_type": "design_change",
+    "title": "Animated section reveals on scroll (follow-up)",
+    "description": "Fade-in-on-scroll for homepage sections using intersection observer.",
+    "hours": 3.0,
+    "closed_at": "2026-02-11"
+  },
+  {
+    "id": "T-0048",
+    "client_id": "c_acme",
+    "request_type": "bug_fix",
+    "title": "Images failing to load on product page \u2014 reported again",
+    "description": "CDN URLs in HTML are pointing at decommissioned bucket.",
+    "hours": 2.68,
+    "closed_at": "2026-01-18"
+  },
+  {
+    "id": "T-0143",
+    "client_id": "c_summit",
+    "request_type": "urgent_outage",
+    "title": "WP admin locked out for owner (follow-up)",
+    "description": "Restore admin user via WP-CLI and rotate password.",
+    "hours": 1.92,
+    "closed_at": "2026-02-01"
+  },
+  {
+    "id": "T-0031",
+    "client_id": "c_ridge",
+    "request_type": "bug_fix",
+    "title": "Contact form not submitting",
+    "description": "Form submits but returns 500. Check SMTP relay and form plugin logs.",
+    "hours": 2.05,
+    "closed_at": "2026-03-13"
+  },
+  {
+    "id": "T-0026",
+    "client_id": "c_acme",
+    "request_type": "content_update",
+    "title": "Add testimonial to homepage (follow-up)",
+    "description": "Insert new client testimonial with photo to homepage carousel.",
+    "hours": 0.62,
+    "closed_at": "2026-04-27"
+  },
+  {
+    "id": "T-0116",
+    "client_id": "c_ridge",
+    "request_type": "plugin_issue",
+    "title": "Translation plugin missing strings (follow-up)",
+    "description": "Re-scan template files and re-import .po strings.",
+    "hours": 1.76,
+    "closed_at": "2026-03-10"
+  },
+  {
+    "id": "T-0146",
+    "client_id": "c_acme",
+    "request_type": "urgent_outage",
+    "title": "Login loop after plugin update (follow-up)",
+    "description": "Session cookie domain mismatch; revert plugin to prior version.",
+    "hours": 2.34,
+    "closed_at": "2026-01-13"
+  },
+  {
+    "id": "T-0124",
+    "client_id": "c_north",
+    "request_type": "urgent_outage",
+    "title": "SSL certificate expired",
+    "description": "Renew certificate via ACME and force reissue.",
+    "hours": 1.39,
+    "closed_at": "2026-04-20"
+  },
+  {
+    "id": "T-0148",
+    "client_id": "c_north",
+    "request_type": "urgent_outage",
+    "title": "Checkout completely broken on mobile",
+    "description": "JS bundle hash mismatch after deploy; rebuild and redeploy.",
+    "hours": 3.7,
+    "closed_at": "2026-03-02"
+  },
+  {
+    "id": "T-0077",
+    "client_id": "c_kanawha",
+    "request_type": "design_change",
+    "title": "Refresh footer layout (follow-up)",
+    "description": "Restyle footer columns and add new newsletter signup.",
+    "hours": 1.9,
+    "closed_at": "2026-04-10"
+  },
+  {
+    "id": "T-0120",
+    "client_id": "c_kanawha",
+    "request_type": "plugin_issue",
+    "title": "Security plugin blocking legitimate logins \u2014 reported again",
+    "description": "Whitelist office IPs in firewall rule.",
+    "hours": 1.62,
+    "closed_at": "2026-01-10"
+  },
+  {
+    "id": "T-0147",
+    "client_id": "c_vinyl",
+    "request_type": "urgent_outage",
+    "title": "Login loop after plugin update \u2014 reported again",
+    "description": "Session cookie domain mismatch; revert plugin to prior version.",
+    "hours": 2.19,
+    "closed_at": "2026-03-06"
+  },
+  {
+    "id": "T-0090",
+    "client_id": "c_harbor",
+    "request_type": "design_change",
+    "title": "Animated section reveals on scroll \u2014 reported again",
+    "description": "Fade-in-on-scroll for homepage sections using intersection observer.",
+    "hours": 2.92,
+    "closed_at": "2026-04-09"
+  },
+  {
+    "id": "T-0002",
+    "client_id": "c_moss",
+    "request_type": "content_update",
+    "title": "Update hours on contact page (follow-up)",
+    "description": "Change opening hours on the contact page to new schedule.",
+    "hours": 0.59,
+    "closed_at": "2026-02-01"
+  },
+  {
+    "id": "T-0021",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Replace expired promo banner \u2014 reported again",
+    "description": "Remove outdated promo banner and restore default layout.",
+    "hours": 0.55,
+    "closed_at": "2026-02-16"
+  },
+  {
+    "id": "T-0049",
+    "client_id": "c_vinyl",
+    "request_type": "bug_fix",
+    "title": "404 on old blog URL after slug change",
+    "description": "Add 301 redirect from old URL to new.",
+    "hours": 1.39,
+    "closed_at": "2026-02-21"
+  },
+  {
+    "id": "T-0052",
+    "client_id": "c_ridge",
+    "request_type": "bug_fix",
+    "title": "Footer column misaligned on Firefox",
+    "description": "Flexbox gap rule unsupported in old Firefox; add fallback.",
+    "hours": 1.39,
+    "closed_at": "2026-01-06"
+  },
+  {
+    "id": "T-0129",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "Database connection refused \u2014 reported again",
+    "description": "DB instance hit max connections; tune pool and recycle.",
+    "hours": 4.37,
+    "closed_at": "2026-02-07"
+  },
+  {
+    "id": "T-0099",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Stripe plugin payment intent error \u2014 reported again",
+    "description": "Some payment intents failing with idempotency-key collision.",
+    "hours": 3.04,
+    "closed_at": "2026-02-05"
+  },
+  {
+    "id": "T-0094",
+    "client_id": "c_summit",
+    "request_type": "plugin_issue",
+    "title": "Yoast SEO plugin throwing PHP warnings",
+    "description": "Warnings in admin after WP core update \u2014 bump plugin version.",
+    "hours": 0.9,
+    "closed_at": "2026-04-24"
+  },
+  {
+    "id": "T-0058",
+    "client_id": "c_ridge",
+    "request_type": "bug_fix",
+    "title": "Checkout button greyed out",
+    "description": "JS error blocks submit handler when shipping country selected.",
+    "hours": 2.93,
+    "closed_at": "2026-04-22"
+  },
+  {
+    "id": "T-0083",
+    "client_id": "c_summit",
+    "request_type": "design_change",
+    "title": "Refresh About page imagery (follow-up)",
+    "description": "Replace stock photos with team photos provided.",
+    "hours": 1.2,
+    "closed_at": "2026-04-04"
+  },
+  {
+    "id": "T-0045",
+    "client_id": "c_kanawha",
+    "request_type": "bug_fix",
+    "title": "Newsletter signup throws error \u2014 reported again",
+    "description": "Mailchimp integration returning invalid API key \u2014 re-auth.",
+    "hours": 1.89,
+    "closed_at": "2026-01-23"
+  },
+  {
+    "id": "T-0125",
+    "client_id": "c_dental",
+    "request_type": "urgent_outage",
+    "title": "SSL certificate expired (follow-up)",
+    "description": "Renew certificate via ACME and force reissue.",
+    "hours": 1.3,
+    "closed_at": "2026-02-25"
+  },
+  {
+    "id": "T-0064",
+    "client_id": "c_acme",
+    "request_type": "design_change",
+    "title": "New homepage hero layout",
+    "description": "Two-column hero with text left, image right; mobile stacks vertically.",
+    "hours": 3.93,
+    "closed_at": "2026-01-21"
+  },
+  {
+    "id": "T-0062",
+    "client_id": "c_summit",
+    "request_type": "design_change",
+    "title": "Change primary button colour to brand teal (follow-up)",
+    "description": "Update CSS variable for primary button background and hover.",
+    "hours": 1.07,
+    "closed_at": "2026-01-14"
+  },
+  {
+    "id": "T-0123",
+    "client_id": "c_north",
+    "request_type": "urgent_outage",
+    "title": "Site is down \u2014 500 error sitewide \u2014 reported again",
+    "description": "Origin returning 500 \u2014 likely PHP memory exhaustion. Restart php-fpm and raise memory limit.",
+    "hours": 3.99,
+    "closed_at": "2026-02-19"
+  },
+  {
+    "id": "T-0088",
+    "client_id": "c_north",
+    "request_type": "design_change",
+    "title": "Animated section reveals on scroll",
+    "description": "Fade-in-on-scroll for homepage sections using intersection observer.",
+    "hours": 2.85,
+    "closed_at": "2026-01-10"
+  },
+  {
+    "id": "T-0081",
+    "client_id": "c_moss",
+    "request_type": "design_change",
+    "title": "Add product hover-state animations \u2014 reported again",
+    "description": "Subtle zoom + shadow on hover for product cards.",
+    "hours": 2.55,
+    "closed_at": "2026-02-27"
+  },
+  {
+    "id": "T-0096",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Yoast SEO plugin throwing PHP warnings \u2014 reported again",
+    "description": "Warnings in admin after WP core update \u2014 bump plugin version.",
+    "hours": 0.8,
+    "closed_at": "2026-03-08"
+  },
+  {
+    "id": "T-0054",
+    "client_id": "c_moss",
+    "request_type": "bug_fix",
+    "title": "Footer column misaligned on Firefox \u2014 reported again",
+    "description": "Flexbox gap rule unsupported in old Firefox; add fallback.",
+    "hours": 1.69,
+    "closed_at": "2026-02-13"
+  },
+  {
+    "id": "T-0108",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Image-optimisation plugin license expired \u2014 reported again",
+    "description": "Renew license and re-enable bulk optimisation.",
+    "hours": 0.33,
+    "closed_at": "2026-02-17"
+  },
+  {
+    "id": "T-0014",
+    "client_id": "c_dental",
+    "request_type": "content_update",
+    "title": "Add blog post about new product launch (follow-up)",
+    "description": "Publish announcement post with images and CTA.",
+    "hours": 1.58,
+    "closed_at": "2026-03-16"
+  },
+  {
+    "id": "T-0091",
+    "client_id": "c_kanawha",
+    "request_type": "plugin_issue",
+    "title": "Update WooCommerce to latest version",
+    "description": "Apply minor version update and smoke-test checkout flow.",
+    "hours": 1.56,
+    "closed_at": "2026-02-01"
+  },
+  {
+    "id": "T-0102",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Caching plugin breaking AJAX cart \u2014 reported again",
+    "description": "Exclude cart fragments from page cache.",
+    "hours": 1.93,
+    "closed_at": "2026-04-01"
+  },
+  {
+    "id": "T-0030",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Update About Us copy \u2014 reported again",
+    "description": "Rewrite About Us section per provided copy doc.",
+    "hours": 1.46,
+    "closed_at": "2026-04-07"
+  },
+  {
+    "id": "T-0105",
+    "client_id": "c_ridge",
+    "request_type": "plugin_issue",
+    "title": "Form plugin double-sending submissions \u2014 reported again",
+    "description": "Disable duplicate-submit safeguard misfire after AJAX retry.",
+    "hours": 1.46,
+    "closed_at": "2026-04-13"
+  },
+  {
+    "id": "T-0111",
+    "client_id": "c_kanawha",
+    "request_type": "plugin_issue",
+    "title": "Backup plugin failing nightly \u2014 reported again",
+    "description": "Disk full on staging; rotate retention policy.",
+    "hours": 2.49,
+    "closed_at": "2026-02-13"
+  },
+  {
+    "id": "T-0131",
+    "client_id": "c_kanawha",
+    "request_type": "urgent_outage",
+    "title": "Payment gateway returning declines on all orders (follow-up)",
+    "description": "Gateway API key rotated; update env and redeploy.",
+    "hours": 4.4,
+    "closed_at": "2026-03-21"
+  },
+  {
+    "id": "T-0012",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Update pricing table \u2014 reported again",
+    "description": "Adjust pricing tiers and feature list on pricing page.",
+    "hours": 1.03,
+    "closed_at": "2026-04-11"
+  },
+  {
+    "id": "T-0023",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Update menu PDF download (follow-up)",
+    "description": "Replace linked PDF with the latest menu version.",
+    "hours": 0.33,
+    "closed_at": "2026-04-19"
+  },
+  {
+    "id": "T-0079",
+    "client_id": "c_blue",
+    "request_type": "design_change",
+    "title": "Add product hover-state animations",
+    "description": "Subtle zoom + shadow on hover for product cards.",
+    "hours": 2.38,
+    "closed_at": "2026-04-04"
+  },
+  {
+    "id": "T-0028",
+    "client_id": "c_moss",
+    "request_type": "content_update",
+    "title": "Update About Us copy",
+    "description": "Rewrite About Us section per provided copy doc.",
+    "hours": 1.11,
+    "closed_at": "2026-02-07"
+  },
+  {
+    "id": "T-0013",
+    "client_id": "c_moss",
+    "request_type": "content_update",
+    "title": "Add blog post about new product launch",
+    "description": "Publish announcement post with images and CTA.",
+    "hours": 1.55,
+    "closed_at": "2026-03-07"
+  },
+  {
+    "id": "T-0072",
+    "client_id": "c_vinyl",
+    "request_type": "design_change",
+    "title": "Update fonts to match new brand kit \u2014 reported again",
+    "description": "Load new Google Fonts and update typography scale.",
+    "hours": 1.81,
+    "closed_at": "2026-04-10"
+  },
+  {
+    "id": "T-0006",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Add new staff bio to team page \u2014 reported again",
+    "description": "Add bio and photo for new hire to the team page.",
+    "hours": 1.39,
+    "closed_at": "2026-04-12"
+  },
+  {
+    "id": "T-0140",
+    "client_id": "c_harbor",
+    "request_type": "urgent_outage",
+    "title": "CDN purge needed \u2014 stale cached pages (follow-up)",
+    "description": "Full CDN purge after homepage redeploy.",
+    "hours": 1.19,
+    "closed_at": "2026-04-13"
+  },
+  {
+    "id": "T-0059",
+    "client_id": "c_kanawha",
+    "request_type": "bug_fix",
+    "title": "Checkout button greyed out (follow-up)",
+    "description": "JS error blocks submit handler when shipping country selected.",
+    "hours": 2.76,
+    "closed_at": "2026-02-02"
+  },
+  {
+    "id": "T-0101",
+    "client_id": "c_acme",
+    "request_type": "plugin_issue",
+    "title": "Caching plugin breaking AJAX cart (follow-up)",
+    "description": "Exclude cart fragments from page cache.",
+    "hours": 2.33,
+    "closed_at": "2026-01-06"
+  },
+  {
+    "id": "T-0011",
+    "client_id": "c_vinyl",
+    "request_type": "content_update",
+    "title": "Update pricing table (follow-up)",
+    "description": "Adjust pricing tiers and feature list on pricing page.",
+    "hours": 1.39,
+    "closed_at": "2026-04-04"
+  },
+  {
+    "id": "T-0027",
+    "client_id": "c_ridge",
+    "request_type": "content_update",
+    "title": "Add testimonial to homepage \u2014 reported again",
+    "description": "Insert new client testimonial with photo to homepage carousel.",
+    "hours": 0.62,
+    "closed_at": "2026-04-07"
+  },
+  {
+    "id": "T-0067",
+    "client_id": "c_dental",
+    "request_type": "design_change",
+    "title": "Redesign pricing cards",
+    "description": "Switch from list view to three-card layout with featured tier centred.",
+    "hours": 2.87,
+    "closed_at": "2026-03-17"
+  },
+  {
+    "id": "T-0046",
+    "client_id": "c_ridge",
+    "request_type": "bug_fix",
+    "title": "Images failing to load on product page",
+    "description": "CDN URLs in HTML are pointing at decommissioned bucket.",
+    "hours": 2.37,
+    "closed_at": "2026-01-04"
+  },
+  {
+    "id": "T-0103",
+    "client_id": "c_vinyl",
+    "request_type": "plugin_issue",
+    "title": "Form plugin double-sending submissions",
+    "description": "Disable duplicate-submit safeguard misfire after AJAX retry.",
+    "hours": 1.5,
+    "closed_at": "2026-01-25"
+  },
+  {
+    "id": "T-0134",
+    "client_id": "c_ridge",
+    "request_type": "urgent_outage",
+    "title": "Site loading blank white page (follow-up)",
+    "description": "Fatal PHP error after plugin auto-update; rollback plugin.",
+    "hours": 2.33,
+    "closed_at": "2026-01-24"
+  },
+  {
+    "id": "T-0078",
+    "client_id": "c_moss",
+    "request_type": "design_change",
+    "title": "Refresh footer layout \u2014 reported again",
+    "description": "Restyle footer columns and add new newsletter signup.",
+    "hours": 1.8,
+    "closed_at": "2026-02-20"
+  },
+  {
+    "id": "T-0093",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Update WooCommerce to latest version \u2014 reported again",
+    "description": "Apply minor version update and smoke-test checkout flow.",
+    "hours": 1.38,
+    "closed_at": "2026-02-10"
+  },
+  {
+    "id": "T-0100",
+    "client_id": "c_north",
+    "request_type": "plugin_issue",
+    "title": "Caching plugin breaking AJAX cart",
+    "description": "Exclude cart fragments from page cache.",
+    "hours": 2.22,
+    "closed_at": "2026-02-06"
+  },
+  {
+    "id": "T-0075",
+    "client_id": "c_blue",
+    "request_type": "design_change",
+    "title": "Add dark-mode toggle \u2014 reported again",
+    "description": "Implement prefers-color-scheme and a manual switch in header.",
+    "hours": 5.02,
+    "closed_at": "2026-04-19"
+  },
+  {
+    "id": "T-0106",
+    "client_id": "c_blue",
+    "request_type": "plugin_issue",
+    "title": "Image-optimisation plugin license expired",
+    "description": "Renew license and re-enable bulk optimisation.",
+    "hours": 0.56,
+    "closed_at": "2026-02-22"
+  },
+  {
+    "id": "T-0086",
+    "client_id": "c_vinyl",
+    "request_type": "design_change",
+    "title": "New 404 page design (follow-up)",
+    "description": "Custom 404 illustration plus search bar and recent posts list.",
+    "hours": 1.94,
+    "closed_at": "2026-02-03"
+  },
+  {
+    "id": "T-0032",
+    "client_id": "c_harbor",
+    "request_type": "bug_fix",
+    "title": "Contact form not submitting (follow-up)",
+    "description": "Form submits but returns 500. Check SMTP relay and form plugin logs.",
+    "hours": 1.99,
+    "closed_at": "2026-03-22"
+  },
+  {
+    "id": "T-0084",
+    "client_id": "c_north",
+    "request_type": "design_change",
+    "title": "Refresh About page imagery \u2014 reported again",
+    "description": "Replace stock photos with team photos provided.",
+    "hours": 0.78,
+    "closed_at": "2026-03-25"
+  },
+  {
+    "id": "T-0085",
+    "client_id": "c_summit",
+    "request_type": "design_change",
+    "title": "New 404 page design",
+    "description": "Custom 404 illustration plus search bar and recent posts list.",
+    "hours": 1.63,
+    "closed_at": "2026-02-26"
+  },
+  {
+    "id": "T-0024",
+    "client_id": "c_dental",
+    "request_type": "content_update",
+    "title": "Update menu PDF download \u2014 reported again",
+    "description": "Replace linked PDF with the latest menu version.",
+    "hours": 0.94,
+    "closed_at": "2026-02-15"
+  }
+]

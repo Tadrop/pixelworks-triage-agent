@@ -1,0 +1,26 @@
+{
+  "by_domain": {
+    "acmecoffee.com": {"id": "c_acme", "name": "Acme Coffee Roasters"},
+    "blueharbor.co": {"id": "c_blue", "name": "Blue Harbor Realty"},
+    "northstarclinic.com": {"id": "c_north", "name": "North Star Clinic"},
+    "summit-legal.com": {"id": "c_summit", "name": "Summit Legal LLP"},
+    "ridgeline-outdoors.com": {"id": "c_ridge", "name": "Ridgeline Outdoors"},
+    "vinylvault.shop": {"id": "c_vinyl", "name": "Vinyl Vault Records"},
+    "harborbakery.com": {"id": "c_harbor", "name": "Harbor Bakery"},
+    "mossandfern.com": {"id": "c_moss", "name": "Moss & Fern Florists"},
+    "kanawha-yoga.com": {"id": "c_kanawha", "name": "Kanawha Yoga Studio"},
+    "northridge-dental.com": {"id": "c_dental", "name": "Northridge Dental"}
+  },
+  "by_slack_channel": {
+    "C_ACME_TRIAGE": "c_acme",
+    "C_BLUE_TRIAGE": "c_blue",
+    "C_NORTH_TRIAGE": "c_north",
+    "C_SUMMIT_TRIAGE": "c_summit",
+    "C_RIDGE_TRIAGE": "c_ridge",
+    "C_VINYL_TRIAGE": "c_vinyl",
+    "C_HARBOR_TRIAGE": "c_harbor",
+    "C_MOSS_TRIAGE": "c_moss",
+    "C_KANAWHA_TRIAGE": "c_kanawha",
+    "C_DENTAL_TRIAGE": "c_dental"
+  }
+}
